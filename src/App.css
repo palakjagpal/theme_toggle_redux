@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+
+.app.light {
+  background-color: #f4f4f4;
+  color: #0c0118;
+}
+
+
+.app.dark {
+  background-color: #0c0118;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px;
+
+  border-bottom: 1px solid gray;
+
+  transition: all 0.4s ease;
+}
+
+.navbar button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+
+  min-height: calc(100vh - 80px);
+
+  padding: 20px;
+
+  border-right: 1px solid gray;
+
+  transition: all 0.4s ease;
+}
+
+.sidebar ul {
+  margin-top: 20px;
+}
+
+.sidebar li {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+
+  transition: all 0.4s ease;
+}
+
+.content p {
+  margin-top: 20px;
+}
